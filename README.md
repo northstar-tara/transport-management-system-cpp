@@ -22,7 +22,7 @@ A role-based console **Transport Management System** built in **C++** with persi
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/northstar-tara/transport-management-system-cpp.git](https://github.com/northstar-tara/transport-management-system-cpp.git)
+git clone https://github.com/northstar-tara/transport-management-system-cpp.git
 cd transport-management-system-cpp
 ```
 
