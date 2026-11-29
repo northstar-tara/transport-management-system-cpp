@@ -35,7 +35,7 @@ g++ -std=c++17 TransportManagementSystem.cpp -o tms
 * **Windows:** `.\tms.exe`
 * **Linux / macOS:** `./tms`
 
-*(Keep `routes.json`, `drivers.json`, `fleet.json`, `tickets.json`, and `flat_fares.txt` in the same working directory as the executable so RAII state persistence loads and saves properly.)*
+*(Keep `routes.json`, `drivers.json`, `fleet.json`, `tickets.json`, and `flat_fares.txt` in the same working directory as the executable so Resource Acquisition Is Initialization (RAII) state persistence loads and saves properly.)*
 
 ---
 
